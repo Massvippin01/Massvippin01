@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<br/>
+<br/> 
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=560&lines=building+full-stack+SaaS+end-to-end;react+%C2%B7+node+%C2%B7+postgres+%C2%B7+next.js;currently+exploring+agentic+AI;great+UIs+are+felt%2C+not+just+seen" alt="typing" />
 
